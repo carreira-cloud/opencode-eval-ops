@@ -68,7 +68,8 @@ runs** — deterministic, countable before every `subagent` call — not tokens
 (`session-usage` is advisory, post-hoc). Compute it at intake and write it into
 the `state.md` Budget block (`references/state-and-gates.md`) — the **budget
 table is mandatory** at intake (the measurement KPI parses it; a plan without it
-is incomplete).
+is incomplete). Verify it with `bun run state-check <state.md>` in `llm-eval-ops`
+(exit 1 names the missing/malformed rows).
 
     E_runs ≈ max(6 * D, observed_runs_per_D * D) + 18   # 16 = final 4x4, 2 = certification
     # observed_runs_per_D: median of the last 3 plans; I2.1 measured ≈15 runs/D.

@@ -24,6 +24,7 @@ matrix, never this skill.
 - `bun run eval:report` — pass matrix + pass@1 from `results/history.jsonl`.
 - `bun run dataset && bun run kpi && bun run export` — refresh dataset/KPIs (read-only on the OpenCode session store).
 - `bun run budget-hint` — prints the measured medians (runs/deliverable, builds/deliverable, review rounds/deliverable) and the suggested `E_runs` ceiling from `data/kpi.json` for the intake budget block.
+- `bun run state-check <state.md>` — validates the mandatory Budget table (deliverables, builds, review rounds, subagent runs; numeric cap/used); exit 1 with the missing/malformed rows.
 - Scheduled OpenCode automations (see the installation's deployment docs): daily dataset+KPI; weekly verify + smoke; monthly verify + full task set.
 
 ## Role → model resolution (at intake)
