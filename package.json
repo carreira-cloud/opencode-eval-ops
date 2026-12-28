@@ -1,0 +1,39 @@
+{
+  "name": "opencode-eval-ops",
+  "version": "0.2.0",
+  "description": "OpenCode plugin: llm-eval-ops TUI panel (KPIs + eval report) and the subagent-orchestrator skill + agent",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./tui": "./src/tui.tsx"
+  },
+  "files": [
+    "src",
+    "skills",
+    "agents",
+    "tsconfig.json",
+    "README.md"
+  ],
+  "peerDependencies": {
+    "@opencode/plugin": ">=2.0.0",
+    "@opentui/core": ">=0.8.0",
+    "@opentui/solid": ">=0.8.0",
+    "solid-js": ">=1.9.0"
+  },
+  "peerDependenciesMeta": {
+    "@opentui/core": {
+      "optional": true
+    },
+    "@opentui/solid": {
+      "optional": true
+    },
+    "solid-js": {
+      "optional": true
+    }
+  },
+  "license": "MIT",
+  "scripts": {
+    "test": "bun test",
+    "check": "bun scripts/check.ts"
+  }
+}

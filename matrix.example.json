@@ -1,0 +1,32 @@
+{
+  "models": {
+    "build": "local-provider/build-model",
+    "gate": "local-provider/build-model",
+    "review": "remote-provider/review-model",
+    "final": [
+      "remote-provider/model-a",
+      "remote-provider/model-b"
+    ],
+    "coordinator": "local-provider/build-model"
+  },
+  "singleSlot": [
+    "local-provider"
+  ],
+  "allowedProviders": {
+    "final": [
+      "remote-provider"
+    ]
+  },
+  "auxiliary": {
+    "review-fallback": "local-provider/fallback-review-model"
+  },
+  "notes": {
+    "build": "only build provider; fixed for the whole plan",
+    "gate": "clean-tree evidence re-run; independence comes from the re-run",
+    "review": "independent weights from the builder",
+    "final": "distinct families/providers for the four perspectives"
+  },
+  "fallback": {
+    "review": "local-provider/fallback-review-model"
+  }
+}
