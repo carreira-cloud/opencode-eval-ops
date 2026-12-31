@@ -1,8 +1,12 @@
 # opencode-eval-ops
 
-[![CI](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![OpenCode V2](https://img.shields.io/badge/OpenCode-V2-black.svg)](https://opencode.ai)
 
-One OpenCode plugin that carries the **measurement + orchestration kit**:
+**Start here** — the protocol piece of the [Agent Harness](https://carreira.cloud/harness/)
+kit. One OpenCode plugin that carries the **measurement + orchestration kit** — it
+loads the `Plan Orchestrator` agent, the `opencode-subagent-orchestrator` skill and
+the model-matrix example (`matrix.example.json`) with the installation:
 
 - **Server part** (`src/index.ts`) — registers the `opencode-subagent-orchestrator`
   skill (bundled `skills/opencode-subagent-orchestrator/`, including its
@@ -16,6 +20,15 @@ One OpenCode plugin that carries the **measurement + orchestration kit**:
   **Eval-ops: Open eval-ops KPIs**. `esc`/`q` closes, `r` reloads, 30 s
   auto-refresh. Data dir defaults to `~/Projects/llm-eval-ops` (override with
   `EVAL_OPS_DIR`).
+
+## Part of the Agent Harness
+
+This repository is one piece of the **Agent Harness** consulting kit:
+
+- **[opencode-eval-ops](https://github.com/carreira-cloud/opencode-eval-ops)** — the protocol: the `Plan Orchestrator` agent, the `opencode-subagent-orchestrator` skill and the model-matrix example, shipped as one OpenCode plugin.
+- **[plan-orchestrator-panel](https://github.com/carreira-cloud/opencode-plan-orchestrator-panel)** — observability and gates: the TUI plan panel and the Prometheus metrics endpoint.
+- **[llm-eval-ops](https://github.com/carreira-cloud/llm-eval-ops)** — the measurement: session harvest, KPIs and eval runs.
+- **Landing page** — [carreira.cloud/harness](https://carreira.cloud/harness/): the kit overview and entry point.
 
 ## Commands
 
